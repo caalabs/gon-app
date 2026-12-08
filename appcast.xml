@@ -3,6 +3,14 @@
   <channel>
     <title>Gon</title>
     <item>
+      <title>Gon 0.8.0</title>
+      <pubDate>Tue, 08 Dec 2026 16:55:39 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/caalabs/gon-app/releases/download/v0.8.0/Gon-0.8.0.dmg" type="application/octet-stream" sparkle:edSignature="nRFLIrPNdGJNqFtgDMxi98UnmNDHDtcTssoHYC5BZ7ypK40VNQHpCwDENYakcSmM9CqyiZVdTi7XS2y72QeTAw==" length="10590563"/>
+    </item>
+    <item>
       <title>Gon 0.7.2</title>
       <pubDate>Fri, 13 Nov 2026 17:44:27 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
